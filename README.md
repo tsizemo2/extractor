@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/31750799/README.md)
 # simple_ROI_extractor
 
-Tool built for the Osman lab to create individual videos for each animal tested using a 2-by-2 box arena. User supplies 1 recording of 4 animals in their chambers, manually draws bounds of each chamber, then user gets 4 recordings, 1 per animal/chamber.
+Tool built for the [Osman lab](https://www.albany.edu/biology/faculty/aya-osman) to create individual videos for each animal tested using a 2-by-2 box arena. User supplies 1 recording of 4 animals in their chambers, manually draws bounds of each chamber, then user gets 4 recordings, 1 per animal/chamber.
 
 Currently, the user has to manually draw the bounds of each chamber because the camera is not in exactly the same position across all recordings. If/when this changes, this can be changed so each chamber's coordinates are supplied once before batch ROI extraction. That said, once ROIs are supplied everything is automated.
 
